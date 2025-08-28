@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+font-family: 'segoe UI', Arial,sans-serif;
+background-color: rgb(223, 214, 231);
+color: black;
+line-height: 1.6;
+
+}
+.container {
+width: 100%;
+max-width: 800%px;
+margin: 0 auto;
+
+} 
+header{
+    background-color: bisque;
+    color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+#cabecalho h1{
+margin-left: 10px;
+
+}
+nav ul {
+list-style: none;
+margin-right: 10px;
+
+}
+nav ul li  {
+   display:inline-block;
+    margin-left: 20px;
+      
+}
+nav ul li a {
+    color: azure;
+    text-decoration:none;
+    transition: color 0.2s ease;
+
+}
+section {
+    background-color: blanchedalmond;
+    padding: 20px 0;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow:0 2px 5px rgba(red, green, blue, alpha);
+}
+#sobre{
+    text-align: center;
+    .foto{
+        width: 150px ;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        display: block;
+        margin: 0 auto 15px;
+    }
+}
+section h2 {
+   color: black;
+   margin-bottom: 10px;
+
+}
+section ul{
+    list-style:disc inside ;
+
+}
+section ul li {
+   margin-bottom: 8px;
+
+}
+footer {
+    text-align: center;
+    padding: 15px 0; 
+    color: blanchedalmond;
+    font: size 14px; ;
+}
